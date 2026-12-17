@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Stocksmith & Inventora vs. KitLedger — 2026 Maker Inventory Savings Calculator</title>
+  <meta name="description" content="Compare annual Shopify BOM and raw-materials inventory software costs across Stocksmith, Inventora, Craftybase, and KitLedger based on your monthly order volume." />
 <style>
   :root {
     --bg: #f6f8f7;
@@ -146,6 +147,44 @@
     border-radius: 8px; font-size: 13px; font-weight: 600; white-space: nowrap;
   }
 </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Stocksmith & Inventora vs. KitLedger Maker Inventory Savings Calculator",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Web",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Why compare annual inventory software costs by order volume?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Many legacy Shopify inventory tools jump sharply in monthly pricing as soon as you pass 250 or 1,000 monthly orders. This calculator shows your true 12-month cost side by side."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does KitLedger work for makers migrating off Shopify Stocky?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes\u2014KitLedger is built for small-batch makers and kit sellers who need raw-materials BOM tracking, reorder points, and PO generation without enterprise ERP pricing."
+      }
+    }
+  ]
+}
+  </script>
 </head>
 <body>
   <header class="topbar">
@@ -261,7 +300,12 @@
       <p><strong>Migrating from a Stocky CSV export?</strong> Clean missing lead times and zero unit costs first in our free browser-based BOM &amp; Stocky utilities.</p>
       <a href="https://ndabney562.github.io/kitledger-bom-calculator/" target="_blank" rel="noopener">Open Free BOM Calculator</a>
     </section>
-  </main>
+  
+  <section aria-label="Frequently Asked Questions" style="max-width:1040px;margin:24px auto 0;padding:0 16px;">
+    <h2 style="font-size:1.05rem;margin:0 0 12px;">Frequently Asked Questions</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px;"><div style="background:rgba(128,128,128,0.08);border:1px solid rgba(128,128,128,0.22);border-radius:12px;padding:14px 16px;"><h3 style="margin:0 0 6px;font-size:0.95rem;">Why compare annual inventory software costs by order volume?</h3><p style="margin:0;font-size:0.86rem;opacity:0.85;line-height:1.5;">Many legacy Shopify inventory tools jump sharply in monthly pricing as soon as you pass 250 or 1,000 monthly orders. This calculator shows your true 12-month cost side by side.</p></div><div style="background:rgba(128,128,128,0.08);border:1px solid rgba(128,128,128,0.22);border-radius:12px;padding:14px 16px;"><h3 style="margin:0 0 6px;font-size:0.95rem;">Does KitLedger work for makers migrating off Shopify Stocky?</h3><p style="margin:0;font-size:0.86rem;opacity:0.85;line-height:1.5;">Yes—KitLedger is built for small-batch makers and kit sellers who need raw-materials BOM tracking, reorder points, and PO generation without enterprise ERP pricing.</p></div></div>
+  </section>
+</main>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
